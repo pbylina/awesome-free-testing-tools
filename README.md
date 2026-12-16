@@ -24,6 +24,7 @@ Feel free to make Pull Requests to add additional tools that you feel may help t
 - **[Cypress](https://www.cypress.io)**: Free for local testing workflows.  
 - **[Playwright](https://playwright.dev)**: Free, robust end-to-end testing for modern web apps.  
 - **[Puppeteer](https://pptr.dev)**: Free browser automation for testing and scraping.  
+- **[Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)**: Chromium browser with separate profiles for testing multi-user workflows with Playwright.
 
 ---
 
