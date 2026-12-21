@@ -66,6 +66,7 @@ Feel free to make Pull Requests to add additional tools that you feel may help t
 - **[Burp Suite Community Edition](https://portswigger.net/burp/community)**: Free version for web vulnerability scanning.  
 - **[SQLMap](https://sqlmap.org/)**: Free tool for SQL injection detection and testing.  
 - **[Nikto](https://cirt.net/Nikto2)**: Open-source web server scanner for vulnerabilities.  
+- **[HackerMe](https://hackerme.ai/)**: External website security scanner with a free tier; explains findings and fixes in plain language.  
 
 ---
 
